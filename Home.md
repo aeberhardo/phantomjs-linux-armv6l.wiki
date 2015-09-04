@@ -1,0 +1,1 @@
+Please have a look at https://github.com/spfaffly/phantomjs-linux-armv6l for a current PhantomJS 2.0 build. Updated compiling instructions can be found at https://www.bitpi.co/2015/02/11/compiling-phantomjs-on-raspberry-pi/. Thanks to @spfaffly for the effort.
